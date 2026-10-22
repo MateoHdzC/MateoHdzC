@@ -51,14 +51,15 @@ I like understanding systems end to end — from hardware to model, from backend
 ## 📈 Journey
 
 ```text
- JAN 2026          MID 2026            JUL 2026           H2 2026              SEP 2026
-┌───────────┐    ┌──────────────┐    ┌──────────────┐    ┌──────────────┐    ┌──────────────┐
-│ FIRST     │──> │ MY FIRST     │──> │ DEV          │──> │ HARDWARE     │──> │ FULL         │
-│ CODE      │    │ LLM          │    │ TOOLING      │    │ + AI         │    │ PRODUCTS     │
-└───────────┘    └──────────────┘    └──────────────┘    └──────────────┘    └──────────────┘
- A cube that      A month fine-       ErosionGuard:       Arduino, ESP32 and   OpenKey, OpenWork,
- follows the      tuning an LLM       complexity          on-device AI.        AI Code Review,
- mouse.           with PyTorch.       analysis.                                GH-BOT-REPOS.
+ JAN 2026    ●  FIRST CODE ──────── A cube that follows the mouse.
+             │
+ MID 2026    ●  MY FIRST LLM ────── A month fine-tuning an LLM with PyTorch.
+             │
+ JUL 2026    ●  DEV TOOLING ─────── ErosionGuard: complexity analysis.
+             │
+ H2 2026     ●  HARDWARE + AI ───── Arduino, ESP32 and on-device AI.
+             │
+ SEP 2026    ●  FULL PRODUCTS ───── OpenKey, OpenWork, AI Code Review & more.
 ```
 
 ---

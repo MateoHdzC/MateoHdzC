@@ -51,14 +51,15 @@ Me interesa entender los sistemas de punta a punta — del hardware al modelo, d
 ## 📈 Trayectoria
 
 ```text
- ENE 2026          MITAD 2026          JUL 2026           2º SEM 2026          SEP 2026
-┌───────────┐    ┌──────────────┐    ┌──────────────┐    ┌──────────────┐    ┌──────────────┐
-│ PRIMER    │──> │ MI PRIMER    │──> │ HERRAMIENTAS │──> │ HARDWARE     │──> │ PRODUCTOS    │
-│ CÓDIGO    │    │ LLM          │    │ PARA DEVS    │    │ + IA         │    │ COMPLETOS    │
-└───────────┘    └──────────────┘    └──────────────┘    └──────────────┘    └──────────────┘
- Un cubo que      Un mes haciendo     ErosionGuard:       Arduino, ESP32 e     OpenKey, OpenWork,
- sigue el mouse.  fine-tuning de un   análisis de         IA corriendo en      AI Code Review,
-                  LLM con PyTorch.    complejidad.        el dispositivo.      GH-BOT-REPOS.
+ ENE 2026    ●  PRIMER CÓDIGO ───── Un cubo que sigue el mouse.
+             │
+ MITAD 2026  ●  MI PRIMER LLM ───── Un mes de fine-tuning con PyTorch.
+             │
+ JUL 2026    ●  HERRAMIENTAS ────── ErosionGuard: análisis de complejidad.
+             │
+ 2º SEM 2026 ●  HARDWARE + IA ───── Arduino, ESP32 e IA en el dispositivo.
+             │
+ SEP 2026    ●  PRODUCTOS ───────── OpenKey, OpenWork, AI Code Review y más.
 ```
 
 ---
