@@ -111,7 +111,7 @@ DESKTOP       Tauri (Rust) · Electron · PowerShell · PyInstaller
 IA / ML       PyTorch · Ollama · OpenAI · Anthropic · Gemini · Google Colab
 HARDWARE      Arduino · ESP32 / ESP8266 · Armado de PCs
 TOOLING       Git · GitHub Actions · Docker · Vitest · pytest
-APRENDIENDO   Agentes de IA · Linux y servidores · Electrónica · Unreal Engine · Blender
+APRENDIENDO   Agentes de IA · Linux y servidores · Electrónica · Unreal · Blender
 ```
 
 ---
@@ -212,7 +212,7 @@ DESKTOP       Tauri (Rust) · Electron · PowerShell · PyInstaller
 AI / ML       PyTorch · Ollama · OpenAI · Anthropic · Gemini · Google Colab
 HARDWARE      Arduino · ESP32 / ESP8266 · PC building
 TOOLING       Git · GitHub Actions · Docker · Vitest · pytest
-LEARNING      AI agents · Linux & servers · Electronics · Unreal Engine · Blender
+LEARNING      AI agents · Linux & servers · Electronics · Unreal · Blender
 ```
 
 ### 🔄 How I work
