@@ -63,7 +63,7 @@ Me interesa entender los sistemas de punta a punta, del hardware al modelo y del
              │
  NOV 2026    ●  MAHZZTERM ───────── Mi terminal para trabajar con agentes de IA.
              │
- 23 / DIC    ●  WINDOWS Y MAC ───── MahzzTerm va por la v0.9, con beta para macOS.
+ 23 DIC 2026 ●  WINDOWS Y MAC ───── MahzzTerm va por la v0.9, con beta para macOS.
 ```
 
 ---
@@ -168,7 +168,7 @@ I like understanding systems end to end, from hardware to model and from backend
              │
  NOV 2026    ●  MAHZZTERM ───────── My terminal for working with AI agents.
              │
- 23 / DEC    ●  WINDOWS & MAC ───── MahzzTerm is at v0.9, with a macOS beta.
+ 23 DEC 2026 ●  WINDOWS & MAC ───── MahzzTerm is at v0.9, with a macOS beta.
 ```
 
 ### 📦 Projects
